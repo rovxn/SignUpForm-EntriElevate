@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="js/validation.js"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="w-full max-w-md bg-white p-8 rounded-2xl shadow-lg">
+    <h2 class="text-2xl font-bold text-center mb-6 text-gray-800">Sign Up</h2>
+
+    <form id="signupForm" novalidate class="space-y-4">
+
+      <!-- Full Name -->
+      <div>
+        <label for="fullName" class="block text-gray-700 font-medium">Full Name</label>
+        <input type="text" id="fullName" required
+          class="w-full mt-1 p-2 border rounded-md focus:ring-2 focus:ring-blue-500 outline-none">
+        <p class="text-red-500 text-sm mt-1 hidden" id="nameError">Please enter your full name.</p>
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label for="email" class="block text-gray-700 font-medium">Email Address</label>
+        <input type="email" id="email" required
+          class="w-full mt-1 p-2 border rounded-md focus:ring-2 focus:ring-blue-500 outline-none">
+        <p class="text-red-500 text-sm mt-1 hidden" id="emailError">Please enter a valid email.</p>
+      </div>
+
+      <!-- Password -->
+      <div>
+        <label for="password" class="block text-gray-700 font-medium">Password</label>
+        <input type="password" id="password" required minlength="8"
+          class="w-full mt-1 p-2 border rounded-md focus:ring-2 focus:ring-blue-500 outline-none">
+        <p class="text-red-500 text-sm mt-1 hidden" id="passwordError">Password must be at least 8 characters.</p>
+      </div>
+
+      <!-- Confirm Password -->
+      <div>
+        <label for="confirmPassword" class="block text-gray-700 font-medium">Confirm Password</label>
+        <input type="password" id="confirmPassword" required
+          class="w-full mt-1 p-2 border rounded-md focus:ring-2 focus:ring-blue-500 outline-none">
+        <p class="text-red-500 text-sm mt-1 hidden" id="confirmPasswordError">Passwords do not match.</p>
+      </div>
+
+      <!-- Terms -->
+      <div class="flex items-center">
+        <input type="checkbox" id="terms" required
+          class="w-4 h-4 text-blue-500 border-gray-300 rounded focus:ring-blue-500">
+        <label for="terms" class="ml-2 text-gray-700">I agree to the Terms and Conditions</label>
+      </div>
+      <p class="text-red-500 text-sm mt-1 hidden" id="termsError">You must agree before submitting.</p>
+
+      <!-- Submit Button -->
+      <button type="submit"
+        class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg font-medium transition">
+        Sign Up
+      </button>
+
+    </form>
+  </div>
+</body>
+</html>
